@@ -18,9 +18,9 @@ We specifically target "any2vec" algorithms -- `Word2Vec`, `Doc2Vec`, `FastText`
 
 ### Old Design
 
-Refer to the UML diagram link below to get better a view of the old design:
+Refer to the UML diagram below to get better a view of the old design:
 
-[https://drive.google.com/open?id=1jH6YHBlId_lWoKU-AS7W1qoWjeI8nZhE](https://drive.google.com/open?id=1jH6YHBlId_lWoKU-AS7W1qoWjeI8nZhE)
+![any2vec_old_design.png](https://gist.githubusercontent.com/manneshiva/a39b75a4d11ba5c3e6db6799f2353b64/raw/22fbaed47876790d5e741316d42d9e544a02492c/any2vec_old_design.png)
 
 Drawbacks/concerns about existing code base:
 
@@ -84,8 +84,8 @@ More specifically, the new code contains the following base classes:
 
 These bases classes are inherited by the algorithms to provide concrete implementation classes -- `Word2Vec`, `Word2VecVocab`, `Word2VecTrainables`, `Word2VecKeyedVectors`, `FastText`, `FastTextVocab`, `FastTextTrainables`, `FastTextKeyedVectors`, `Doc2Vec`, `Doc2VecVocab`, `Doc2VecTrainables`, `Doc2VecKeyedVectors` and `PoincareKeyedVectors`.
 
-The link below points to a UML diagram that summarizes and gives a better picture of the new design -- [https://drive.google.com/open?id=1WHovkjm1nX52BYswjuyTI9OrZUBBcG74](https://drive.google.com/open?id=1WHovkjm1nX52BYswjuyTI9OrZUBBcG74)
-
+The UML diagram summarizes and gives a better picture of the new design -- 
+![any2vec_new_design.png](https://gist.githubusercontent.com/manneshiva/a39b75a4d11ba5c3e6db6799f2353b64/raw/22fbaed47876790d5e741316d42d9e544a02492c/any2vec_new_design.png)
 #### Key Details
 
 * New design follows a **modular** and **consistent** structure.
