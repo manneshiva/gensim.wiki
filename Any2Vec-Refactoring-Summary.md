@@ -85,7 +85,7 @@ More specifically, the new code contains the following base classes:
 These bases classes are inherited by the algorithms to provide concrete implementation classes -- `Word2Vec`, `Word2VecVocab`, `Word2VecTrainables`, `Word2VecKeyedVectors`, `FastText`, `FastTextVocab`, `FastTextTrainables`, `FastTextKeyedVectors`, `Doc2Vec`, `Doc2VecVocab`, `Doc2VecTrainables`, `Doc2VecKeyedVectors` and `PoincareKeyedVectors`.
 
 The UML diagram summarizes and gives a better picture of the new design -- 
-![any2vec_new_design.png](https://gist.githubusercontent.com/manneshiva/a39b75a4d11ba5c3e6db6799f2353b64/raw/22fbaed47876790d5e741316d42d9e544a02492c/any2vec_new_design.png)
+![any2vec_new_design.png](https://gist.githubusercontent.com/manneshiva/a39b75a4d11ba5c3e6db6799f2353b64/raw/ab604503d8a42e915526f644e2e597cfd4417eb6/any2vec_new_design.png)
 #### Key Details
 
 * New design follows a **modular** and **consistent** structure.
