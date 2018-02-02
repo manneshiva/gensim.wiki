@@ -100,7 +100,5 @@ The UML diagram summarizes and gives a better picture of the new design --
 
 * Callback mechanism would mean *more flexibility to the user* in terms of having individually serving features (e.g. Calculate accuracy using trained vectors on a downstream task at the end of each epoch).
 
-* Drops pure Python implementations and `FastText` wrapper.
-
 * Maintains backward compatibility.
 
